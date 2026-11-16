@@ -15,6 +15,6 @@ Im all over the place on ponytown, but I hang around spawn or the Lego Area Alot
 
 If i am in my cazador skin, please do not cuddle with me as astarion. i am not a cazstar shipper. 
 
-Party : National freak leauge {HqvVXizU}
+Party : National freak leauge {HqvVXizU} 
 
   <img width="1000" height="150" alt="image" src="https://github.com/user-attachments/assets/6caf7022-afa6-4922-a57c-685ff263f0b1" />
